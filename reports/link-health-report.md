@@ -1,6 +1,6 @@
 # PacificMeister Link Health Report
 
-- Generated: 2026-11-25 04:37 UTC
+- Generated: 2026-12-02 17:01 UTC
 - HTML pages scanned: 45
 - Links scanned: 1238
 - Broken internal links: 0
