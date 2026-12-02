@@ -1,6 +1,6 @@
 # PacificMeister SEO Audit Report
 
-- Generated: 2026-11-25 04:15 UTC
+- Generated: 2026-12-02 16:49 UTC
 - Blog pages scanned: 36
 - Inbound warning threshold: 5
 
