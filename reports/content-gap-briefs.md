@@ -1,6 +1,6 @@
 # PacificMeister Content Gap Briefs
 
-- Generated: 2026-12-02 16:57 UTC
+- Generated: 2026-12-09 05:59 UTC
 - Existing HTML pages scanned: 45
 - Topics in library: 15
 - Covered topics: 15
